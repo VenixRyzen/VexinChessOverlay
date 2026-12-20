@@ -1,0 +1,59 @@
+01:13:33 [INFO] [Main] Corner 1/4 (Top-Left) at (824,370) -> Hover Top-Right & press [B]
+01:13:36 [INFO] [Main] Position Editor set g5 -> 'Empty'
+01:13:39 [INFO] [Main] Corner 2/4 (Top-Right) at (898,556) -> Hover Bottom-Right & press [B]
+01:13:40 [INFO] [Main] Corner 3/4 (Bottom-Right) at (898,556) -> Hover Bottom-Left & press [B]
+01:13:43 [INFO] [BoardDetector] Board detection found 0 candidate(s).
+01:13:46 [INFO] [Calibration] Homography matrix locked. BBox={'left': 401, 'top': 163, 'width': 497, 'height': 393}, Conf=100.0%
+01:13:48 [INFO] [Main] Corner 1/4 (Top-Left) at (401,163) -> Hover Top-Right & press [B]
+01:13:56 [INFO] [Main] Corner 2/4 (Top-Right) at (399,164) -> Hover Bottom-Right & press [B]
+01:13:56 [INFO] [Main] Corner 3/4 (Bottom-Right) at (403,166) -> Hover Bottom-Left & press [B]
+01:13:57 [INFO] [Calibration] Homography matrix locked. BBox={'left': 399, 'top': 163, 'width': 64, 'height': 64}, Conf=100.0%
+01:13:57 [INFO] [Main] Corner 1/4 (Top-Left) at (389,164) -> Hover Top-Right & press [B]
+01:13:59 [INFO] [PieceRecognition] Learned new template for 'B' at d5 (total=1).
+01:13:59 [INFO] [Main] Position Editor set d5 -> 'B'
+01:13:59 [INFO] [PieceRecognition] Captured starting templates (White), 12 piece classes.
+01:14:02 [DEBUG] [CloudStockfish] chess-api.com unavailable: HTTPSConnectionPool(host='chess-api.com', port=443): Read timed out. (read timeout=1.8)
+01:14:24 [INFO] [PieceRecognition] Learned new template for 'K' at b7 (total=2).
+01:14:24 [INFO] [Main] Position Editor set b7 -> 'K'
+01:14:26 [INFO] [PieceRecognition] Learned new template for 'K' at a8 (total=3).
+01:14:26 [INFO] [Main] Position Editor set a8 -> 'K'
+01:14:27 [INFO] [PieceRecognition] Refreshed lighting background references on 32 empty squares.
+01:14:28 [INFO] [PieceRecognition] Refreshed lighting background references on 32 empty squares.
+01:14:33 [INFO] [Main] Manual mid-game rebuild -> Knbqkbn1/pKpppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w - - 0 1
+01:14:34 [INFO] [Main] Manual mid-game rebuild -> Knbqkbn1/pKpppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w - - 0 1
+01:14:34 [INFO] [Main] Manual mid-game rebuild -> Knbqkbn1/pKpppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w - - 0 1
+01:14:40 [INFO] [PieceRecognition] Captured starting templates (White), 12 piece classes.
+01:14:40 [INFO] [PieceRecognition] Learned new template for 'K' at b3 (total=2).
+01:14:40 [INFO] [Main] Position Editor set b3 -> 'K'
+01:14:41 [INFO] [PieceRecognition] Captured starting templates (White), 12 piece classes.
+01:14:42 [INFO] [PieceRecognition] Captured starting templates (White), 12 piece classes.
+01:14:42 [INFO] [PieceRecognition] Captured starting templates (White), 12 piece classes.
+01:14:42 [INFO] [PieceRecognition] Captured starting templates (White), 12 piece classes.
+01:14:43 [INFO] [PieceRecognition] Captured starting templates (White), 12 piece classes.
+01:14:45 [INFO] [Main] Corner 2/4 (Top-Right) at (857,397) -> Hover Bottom-Right & press [B]
+01:14:45 [INFO] [Main] Corner 3/4 (Bottom-Right) at (932,363) -> Hover Bottom-Left & press [B]
+01:14:45 [DEBUG] [CloudStockfish] chess-api.com unavailable: HTTPSConnectionPool(host='chess-api.com', port=443): Read timed out. (read timeout=1.8)
+01:14:51 [WARNING] [Synchronizer] Sync mismatch #1 (best_score=-2.8, mean_conf=0.86)
+01:14:51 [WARNING] [Synchronizer] Sync mismatch #2 (best_score=-2.8, mean_conf=0.86)
+01:14:52 [WARNING] [Synchronizer] Sync mismatch #3 (best_score=-2.8, mean_conf=0.86)
+01:14:52 [WARNING] [Synchronizer] Sync mismatch #4 (best_score=-2.8, mean_conf=0.86)
+01:14:52 [WARNING] [Synchronizer] Triggered visual recovery -> PARTIAL_RECON: RNBKQBNR/PPPPPPPP/8/8/8/8/ppppppRp/1nbkqbnN b - - 0 1
+01:14:55 [DEBUG] [CloudStockfish] chess-api.com unavailable: HTTPSConnectionPool(host='chess-api.com', port=443): Read timed out. (read timeout=1.8)
+12:22:00 [INFO] [LocalStockfish] Local Stockfish online: E:\ChessOverlay\engines\stockfish.exe (Threads=4, Hash=64MB)
+12:22:01 [INFO] [Synchronizer] Starting position verified (64/64) -> FULL_SYNC
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['e2e4'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['c7c6'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['d2d4'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['d7d5'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['f1d3'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['d5e4'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['d3e4'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['g8f6'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['g1f3'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['c8f5'] (64/64)
+12:22:01 [INFO] [Synchronizer] Confirmed 1-ply move ['e1g1'] (64/64)
+12:22:01 [INFO] [LocalStockfish] Local Stockfish online: E:\ChessOverlay\engines\stockfish.exe (Threads=4, Hash=64MB)
+12:22:16 [INFO] [LocalStockfish] Local Stockfish online: E:\ChessOverlay\engines\stockfish.exe (Threads=4, Hash=64MB)
+12:22:18 [INFO] [Main] Overlay ready! [K] Detect | [B] 2-Corner | [V] 3D | [F] Flip | [T] My Turn | [G] Fix | [D] Menu
+12:23:10 [INFO] [LocalStockfish] Local Stockfish online: E:\ChessOverlay\engines\stockfish.exe (Threads=4, Hash=64MB)
+12:23:10 [INFO] [Main] Overlay ready! [K] Detect | [B] 2-Corner | [V] 3D | [F] Flip | [T] My Turn | [G] Fix | [D] Menu

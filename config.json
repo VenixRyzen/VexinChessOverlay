@@ -1,0 +1,16 @@
+{
+  "elo": 1400,
+  "elo_step": 100,
+  "min_elo": 600,
+  "max_elo": 2400,
+  "show_two_arrows": false,
+  "compact_mode": false,
+  "show_confidence_heatmap": false,
+  "overlay_opacity": 0.92,
+  "theme": "DARK",
+  "sample_interval_ms": 25,
+  "stability_frames_required": 3,
+  "uncertain_timeout_sec": 0.8,
+  "cloud_sf_depth": 12,
+  "active_profile": "default"
+}
